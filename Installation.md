@@ -69,7 +69,7 @@ $ git checkout version-2.1
 If you are using your own fork, substitute your fork's URL in the clone step. To
 maintain a reference in your fork to the upstream project, type:
 ```
-$ git remote add uptream https://github.com/CORE-POS/IS4C.git
+$ git remote add upstream https://github.com/CORE-POS/IS4C.git
 ```
 
 ## Installing Dependencies
