@@ -4,7 +4,7 @@
 * [Downloading CORE](#downloading-core)
 * [Installing Office](#installing-office)
 * [Installing Lane](#installing-lane)
-* [Composer](#composer)
+* [Composer](#installing-dependencies)
 * [Performance Tuning](#performance-tuning)
 * [Windows Notes](#windows-notes)
 
@@ -77,7 +77,20 @@ If necessary first install [Composer](https://getcomposer.org/) on your system, 
 ```
 $ cd /path/to/webroot/IS4C
 $ cp composer.json.dist composer.json
+# You may need to install composer. On Ubuntu:
+#  $ apt-get composer install
 $ composer install
+# This may not work because of missing PHP extensions:
+#  "the requested PHP extension gd is missing from your system."
+# To get them under Ubuntu:
+# $ apt-cache search gd php
+# If that reports it available:
+# php5.6-gd - GD module for PHP
+# then
+# $ apt-get install php5.6-gd
+# Try again
+# $ composer update
+# If it succeeds composer.lock is created.
 ```
 This will create a `vendor` directory containing all the default dependencies. To install additional plugin packages use the `require` command, e.g.
 ```
