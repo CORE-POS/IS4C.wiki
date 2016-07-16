@@ -188,7 +188,7 @@ Windows setup tends to be more annoying. You need a PHP binaries and Apache bina
       * LoadModule php5_module "C:/PHP5/php5apache2_4.dll"
       * AddHandler application/x-httpd-php .php
     * Note: the LoadModule line should use php5apache2_2.dll with Apache 2.2 and php5apache2_4.dll with Apache 2.4.
-    * Go to C:\PHP5 and copy either php.ini-development or php.ini-production to php.ini. Make additional edits as needed.
+    * Go to C:\PHP5 and copy either php.ini-development or php.ini-production to php.ini. Make additional edits as needed (typically set a timezone, enable extensions, possibly set extension_dir).
     * Restart the Apache service (see above)
     * You can install multiple versions of PHP side by side - e.g., C:\PHP5.3.29, C:\PHP5.4.38, C:\PHP5.5.23, etc. Just alter Apache's httpd.conf to point at a particular PHP version and restart the Apache service. This is the safest way to test new versions and roll back if needed. When installing a new version, you probably want to copy the php.ini file from the current version's directory to the new version's directory.
 * MySQL is much simpler. Just download the Windows installer and click next a lot. When the option comes up to include MySQL in the system PATH, choosing yes may be a good idea. I'm not sure if PHP's mysql extensions are statically or dynamically linked.
