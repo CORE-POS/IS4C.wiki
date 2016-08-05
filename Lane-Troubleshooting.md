@@ -24,7 +24,7 @@ Type a nonsense/invalid sequence into POS. Does the scale beep three times on in
 
 Close the browser and look in `scale-drivers/drivers/NewMagellan/ss-output`. Scan a barcode and verify a new file appears in `ss-output`. If it does, open the browser again and look for errors in the javascript console (or, on newer systems, enable *Show AJAX errors* on the Debug tab of the install/config page).
 
-Stop or kill the current instance of the driver and run `pos.exe -v` from the terminal (probably `sudo mono pos.exe -v on non-Windows systems). On scanning a barcode does `RECV FROM SCALE` have an entry showing your barcode - possibly with an additional prefix or suffix. If `RECV FROM SCALE` is not followed by `PASS TO POS` your scale is not sending scans in the expected format. Datalogic Magellan scales should be in single-cable RS232 mode. Resetting to factory defaults and then switching to single cable may help.
+Stop or kill the current instance of the driver and run `pos.exe -v` from the terminal (probably `sudo mono pos.exe -v` on non-Windows systems). On scanning a barcode does `RECV FROM SCALE` have an entry showing your barcode - possibly with an additional prefix or suffix. If `RECV FROM SCALE` is not followed by `PASS TO POS` your scale is not sending scans in the expected format. Datalogic Magellan scales should be in single-cable RS232 mode. Resetting to factory defaults and then switching to single cable may help.
 
 ### The scanner/scale scans barcodes inconsistently
 If some barcode scans appear on screen but others do not, there's most likely another browser window (or tab) somewhere that's viewing this lane. These additional windows (or tabs) must be closed.
