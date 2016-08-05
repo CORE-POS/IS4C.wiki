@@ -1,5 +1,5 @@
 ### Check the log
-Problems are logging in `log/core_debug.log`. The **Debug** tab of the install/configuration page will provide information about whether the log file has appropriate permissions. If you're unsure whether logging is working, add the line `$warn = 1/0;` to the page you're viewing and then refresh the page. This should log a warning about dividing by zero.
+Problems are logged in `log/core_debug.log`. The **Debug** tab of the install/configuration page will provide information about whether the log file has appropriate permissions. If you're unsure whether logging is working, add the line `$warn = 1/0;` to the page you're viewing and then refresh the page. This should log a warning about dividing by zero.
 
 There are currently two known, expected log messages:
 * A warning that permission was denied trying to read a file from `ss-output`. This is a timing issue with PHP and the driver trying to access a given file simultaneously. The exact details probably vary by OS and filesystem but it's an issue that resolves itself in microseconds.
