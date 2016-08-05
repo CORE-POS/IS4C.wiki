@@ -20,7 +20,7 @@ Enable the good read beep on your scanner, if available. This should make the sc
 
 Try keying a barcode value into POS. If that doesn't work see *Command does nothing* above.
 
-Type a nonsense/invalid sequence into POS. Does the scale beep three times on input unknown? If the scale does not beep verify the driver is running. Look for "pos.exe" or "mono pos.exe" in your system's list of processes. If the driver is running verify that it's configured to manage the scale (see [[NewMagellan]]).
+Type a nonsense/invalid sequence into POS. Does the scale beep three times on input unknown? If the scale does not beep verify the driver is running. Look for "pos.exe" or "mono pos.exe" in your system's list of processes. If the driver is running verify that it's configured to manage the scale (see [[New Magellan]]).
 
 Close the browser and look in `scale-drivers/drivers/NewMagellan/ss-output`. Scan a barcode and verify a new file appears in `ss-output`. If it does, open the browser again and look for errors in the javascript console (or, on newer systems, enable *Show AJAX errors* on the Debug tab of the install/config page).
 
