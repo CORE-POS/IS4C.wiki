@@ -81,6 +81,9 @@ $ mkdir ss-output
 $ sudo chmod -R 777 ss-output
 ```
 
+### Configuring modules
+NewMagellan is configured to load one or more modules where each module is responsible for managing a specific hardware devices. Both configuration methods that follow involve mapping driver modules to devices. See [[NewMagellan Modules]] for information about available modules.
+
 ### Setup devices in ini.json
 *Note: this only works when the driver is compiled for .NET 4.0+ with Newtonsoft.Json.*
 
