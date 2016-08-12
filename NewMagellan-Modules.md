@@ -1,4 +1,4 @@
-[[NewMagellan]] modules are responsible for managing hardware devices. Which modules to load depends on what hardware is present as well as some local preferences.
+[[New Magellan]] modules are responsible for managing hardware devices. Which modules to load depends on what hardware is present as well as some local preferences.
 
 # Scanner-Scale Modules
 ## SPH_Magellan_Scale
