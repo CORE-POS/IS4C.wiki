@@ -16,3 +16,10 @@ Office lists the current version in the footer of most pages. Lane does not. The
 Again the procedure is similar for both Lane and Office. Simply run ```git pull```.
 
 ### Using the Update Tool ###
+A script to simplify the procedure above is available. [Download](files/update-tool.tar.gz) the tool and unpack it in the root directory of your CORE install. Run the `update.php` script. Note that this requires [Composer](https://getcomposer.org/). The script will offer to install composer for you. You may have to manually install `sebastian/git` and/or `symfony/console` depending how old your CORE installation is.
+
+Once `update.php` is working, it provides four ways to update.
+* `update:major` is identical to *Updating to a New Numbered Version* above
+* `update:minor` is identical to *Updating Within the Same Numbered Version* above
+* `update:dev` is for developers who have local changes. This option will create a separate branch and merge the requested version into that new branch. This is essentially what's described in [Git Practices].
+* `update:auto` attempts to update to the latest version. Like `update:dev` this preserves local changes. A `snapshot-` branch is created before updating so changes can be reverted if needed. The output also contains details on how to revert changes to the current branch.
