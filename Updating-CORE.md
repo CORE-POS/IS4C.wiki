@@ -14,3 +14,5 @@ Office lists the current version in the footer of most pages. Lane does not. The
 
 ### Updating Within the Same Numbered Version ###
 Again the procedure is similar for both Lane and Office. Simply run ```git pull```.
+
+### Using the Update Tool ###
