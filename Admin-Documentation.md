@@ -1,6 +1,7 @@
 This section discusses configuration, maintenance, and other information about the overall system.
 
 * [[System Architecture]] - where is data stored and how does data move through the system
+  * [[Multi Store Architecture]] - got more buildings?
 * [[Hardware Requirements]] - what gear you need
 * [[Configuration]] - where is configuration information stored and how is it edited
 * [[User Authentication]] - securing access to the software
