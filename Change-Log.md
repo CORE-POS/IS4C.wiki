@@ -1,3 +1,5 @@
+* [Version 2.3](#230-20160908)
+* [Version 2.2](#220-20160703)
 * [Version 2.1](#210-20160506)
 * [Version 2.0](#200-20160331)
 * [Version 1.10](#1100-20160121)
@@ -27,6 +29,130 @@
 * [Version 0.9.4](#094-20131206)
 * [Version 0.9.3](#093-20131127)
 * [Version 0.9.2](#092-20131115)
+
+## 2.3.0-2016.09.08
+New:
+* Report showing percentage of sales by batch and/or pricing type
+* Report showing movement discrepancies between stores
+* Email & text notifications for special orders (uses carrier
+  email => SMS gateways)
+* Lane ItemAction callback for each record added to the transaction
+* Physical location mapping supports multiple stores
+* Unit file to run NewMagellan via systemd instead of old-style init
+* NCR scale support [theoretically; config steps need to be documented]
+* Lane debug setting to show AJAX-related errors directly onscreen
+* New "LegacyWrapper" sign layout wraps old-style shelftag layouts so they
+  can be used via advanced search
+* Single tag printing via Zebra printer (thanks @Finn; may still need more
+  documentation)
+* Optional monolog support for more robust log distribution & aggregation
+* Tools to locate disparaties between store items
+
+Improved:
+* Price rounding goes down when within a cent
+* Item auto-pars calculated separately per store
+* House coupon list includes start dates
+* Co+op Deals import handles arbitrary width CSVs
+* Separate customer display related javascript
+* Non-UPC special order entries prompt for additional info
+* Extra alert if a new item's UPC potentially matches multiple
+  existing items' department
+* Log lines are hidden in backend receipt reprints
+* StoreBatchMap is optional in single store mode
+* Office does automatic UPC-E expansion
+* Printing sale-price signs via advanced search obeys batch's
+  sign multiplier settings
+* Error handler logs all fatal-style errors that terminate execution
+* Automatically create a default store if none exists
+* Single item movement includes average as well as total sales
+* First day of the week is configurable
+* Lane consistently shifts back to login screen if current session
+  goes pear shaped.
+* Vendor catalog items can be deleted independently
+* Build List shows UPCs in a textarea for copy/paste
+* Purchase order view includes vendor-specific notes
+* Lane class loading uses less disk I/O
+* Disable EMV "declined" receipt that are never desired by customers
+  and cause cashier confusion.
+
+Fixes:
+* Append-to-null notice in origins editor
+* Incorrect store handling in members by zip report
+* Several pos install/config interface bugs
+* Several bootstrap'd special order interface bugs
+* Lane touchscreen javascript issues
+* Unsale item handles all stores
+* Missing "use" statement on DDD callback
+* Batches with single quotes in the name can be deleted
+* Margin tool from search calculates department margins correctly
+* Base item module still saves if no stores exist
+* FannieCRUDPage handles first record saving without HTTP errors
+* A couple lane instances where "CL" was case-sensitive
+* BigGroupPM works as intended now
+* Bring built-in ADOdb in line w/ upstream
+
+## 2.2.0-2016.07.02
+Internal changes in this release are covered
+in more depth in https://github.com/CORE-POS/IS4C/issues/765.
+Follow-up posts & questions welcome.
+
+New:
+* EMV support is actually production-tested
+* Special order setting to fully enable the new UI.
+* Setting for admin email address for alerts
+* New report of owners joining by zip code
+* SKU mapping can produce scannable tags
+* House coupon for % off department excluding sales
+* Notes field for purchase orders, show vendor
+  contact info
+* Purchase orders integrate with special orders
+  without altering inventory counts
+* Report of total purchases by vendor
+* Report of all users and permissions
+
+Improvements:
+* AR activity report includes current day
+* Hardware config ui includdes iSC250
+* Lane sync task includes custPreferences
+* mysqldump uses a timeout to avoid hanging forever
+  and eventually swamping the DB
+* Better managment of DB connect timeouts
+  regardless of underlying driver
+* Generic remomte server checks are more reliable
+  across platforms and PHP versions
+* New plugin to import CPW invoices via email
+* Product history report includes sale price
+  and update type
+* EMV automatically load balances across multiple
+  local relay servers
+* Creating new members defaults to memType 1
+* Item search includes brand field
+* Sale sign price formatting can be disabled
+* Price reduction report doesn't have WFC hard
+  coding anymore.
+* Support for alternate linea app Web Barcode
+* Build-list tool has authentication and
+  separate lists per user
+
+Fixes:
+* ActiveX requests always cancel before the next
+* Signs don't show long floating point values
+* Lane screen doesn't instantly lock if the timeout
+  setting is missing
+* Sig capture works with EMVX
+* Local selection show Yes/No if not origins have
+  been defined
+* UNFI uploader sets organic, GF flags
+* trans_id should be an INT, not TINYINT
+* New purchase orders include a store ID
+* EpScaleLib formats tare correctly
+* Report caching avoids duplication
+* Subdept filtering on several reports
+
+Dev:
+* New cache mechanism to supplement use of $_SESSION
+* Built-in ADOdb is closer to upstream
+* Nearly everything in lane is namespaced
 
 ## 2.1.0-2016.05.06
 Additions:
