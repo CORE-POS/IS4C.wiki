@@ -19,7 +19,7 @@ To run a transaction, *the cashier must first finish ringing in items*.
   * Enter `RP` to print a paper slip regardless of hardware support (or if hardware is having issues)
   * Credit transactions can be reversed by entering `VD` and then on the next screen a password to confirm.
 
-It's possible to skip over step 2 by appending a tender type to the command, e.g. `DATACAPCC`. The command `DATACAPAUTO` will skip directly to step 4 defaulting to card type credit and the current transaction total as the amount.
+It's possible to skip over step 2 by appending a tender type to the command, e.g. `DATACAPCC`. The command `DATACAPAUTO` will skip directly to step 4 defaulting to card type credit (or EMV, if enabled) and the current transaction total as the amount.
 
 ### ID Tech Sign&Pay
 The ID Tech device supports point to point encryption (P2PE) but is tied to one specific processor. There is no way to add EMV support.
