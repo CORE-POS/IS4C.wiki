@@ -1,3 +1,4 @@
+* [Version 2.4](#240-20161117)
 * [Version 2.3](#230-20160908)
 * [Version 2.2](#220-20160703)
 * [Version 2.1](#210-20160506)
@@ -29,6 +30,78 @@
 * [Version 0.9.4](#094-20131206)
 * [Version 0.9.3](#093-20131127)
 * [Version 0.9.2](#092-20131115)
+
+## 2.4.0-2016.11.17
+New:
+* Items can be tagged as requiring narrow tags
+* Hybrid layout puts standard and narrow tag in
+  the same PDF
+* Total sales by vendor report
+* Tool to import co+op basics cost adjustments
+* Backend plugin for tax holidays
+* Setting to invert displayed AR balance for
+  very simplistic prepay setup
+* Extra cost fields to track promo/sale cost
+  as well as invoice/received cost
+* Placeholder system to build service scale
+  expanded text from components
+* Basic functionality to automatically generate
+  purchase orders and submit them via email
+
+Improved:
+* Expanded reporting options for shrink report
+* Item order history links to orders/invoices
+* Batch report includes rings
+* Signs use product.unitofmeasure if present
+  and size is numeric
+* Omit SKUs that duplicate UPCs from standard
+* Older style shelftag layouts are accessible
+  via sign tools
+* Sign UI shows origin entities instead of just
+  freeform text
+* Margin-from-search is store aware
+* Universal use of gettext on the lane side for
+  internationalization
+* Vendor pricing batch tool includes options for
+  "all" and "all retail"
+* Local total for receipt queries transaction
+  rather than relying on session value
+* Lane-side house coupon list omits coupons with
+  a name ending in *. List also heeds coupon
+  start date.
+* inUse discrepancies don't count as item
+  synchronization differences
+* Linked PLU field to tie repack items to
+  equivalent bulk items
+* Super departments can be deleted
+* Open rings and refunds do not interfere with product
+  search
+
+Fixes:
+* Case size calculation on non-received orders
+* Item editor preserves non-zero pricemethods
+* Applying batches for QttyEnforcedPM
+* Preserve EBT balance on decline responses
+* Better check digit handling in tags
+* Chained item editor department selections work
+  with multiple store tabs
+* Save member charge limits correctly
+* Advanced search movement filter
+* Sending fixed weight items to Mettler Toledo
+  scales
+* Load tender mapping from tenders table
+* Removed AR department hardcoding on lane views
+* Bad links in origins editor
+* Item status checker is store aware
+* Use negated cost on void and refund records.
+  Margin report handles historical, non-negated
+  values too.
+
+Dev:
+* ReceiptFormat includes a line width parameter
+* Office includes twig for i18n
+* Input parsing using ParseResult object rather
+  than an array
 
 ## 2.3.0-2016.09.08
 New:
