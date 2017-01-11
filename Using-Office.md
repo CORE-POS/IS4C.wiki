@@ -11,6 +11,7 @@
   * [[Printing Signs]]
   * [[Logging Shrink]]
   * [[Tracking Inventory]]
+    * [[Transferring Between Stores]]
 * [[Managing Members]]
   * [[Equity Adjustments]]
   * [[Inactive Members]]
