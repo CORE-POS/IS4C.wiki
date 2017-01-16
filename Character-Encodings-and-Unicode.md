@@ -23,3 +23,6 @@ Using a `<meta>` tag with content type may help browsers identify the page's con
 * Use some non-ASCII characters that can be represented in both UTF-8 and ISO-8859-1 (e.g., accented vowels) and look for problems.
 
 Problems likely involve string functions and preg_* functions. One of the more common uses of `substr` is to trim a value down to a size that will fit in a database column. For these the correct replacement is `mb_strcut` not `mb_substr`.
+
+### Receipt Printers
+The Epson receipt printers currently supported by CORE do not support any variety of unicode. They support a number of [code pages](https://github.com/CORE-POS/IS4C/blob/master/pos/is4c-nf/lib/PrintHandlers/ESCPOSPrintHandler.php#L310-L323) all of which are one byte encodings. The printers only support 256 characters, max, where byte values 0 through 127 are ASCII and byte values 128 through 255 are designated by the Epson code page.
