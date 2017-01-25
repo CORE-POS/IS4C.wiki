@@ -1,0 +1,15 @@
+_These notes on running CORE on PostgreSQL are experimental_
+
+### Databases & Schemas
+By default CORE groups tables logically in several different named databases. In postgres these will be represented by schemas instead. Configuration options that say "database" effectively mean "schema" with postgres. The actual database name should be the same as the name of the user connecting to postgres.
+
+### Setup
+Create a user, database, and schemas
+```
+CREATE ROLE youruser WITH LOGIN, PASSWORD='yourpassword';
+CREATE DATABASE youruser WITH OWNER=youruser;
+\connect youruser
+CREATE SCHEMA core_op;
+CREATE SCHEMA core_trans;
+CREATE SCHEMA trans_archive;
+```
