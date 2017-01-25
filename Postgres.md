@@ -13,3 +13,6 @@ CREATE SCHEMA core_op;
 CREATE SCHEMA core_trans;
 CREATE SCHEMA trans_archive;
 ```
+
+### Case sensitivity
+Postgres strongly prefers case insensitive identifiers for table and column names. By default these are lowercase. When a name is lowercase, such as `MyTable`, you can refer to it in a query as `mytable` or `MyTable` or mytAble` and all will work. However, case sensitive names can be created by escaping, i.e. `"MyTable"`. Case sensitive identifiers *must* be referred to using correct case and the quotation escape characters.  To avoid littering `identifierEscape` calls everywhere, tables and views are created as lowercase on Postgres.
