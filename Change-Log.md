@@ -1,3 +1,4 @@
+* [Version 2.4](#250-20170223)
 * [Version 2.4](#240-20161117)
 * [Version 2.3](#230-20160908)
 * [Version 2.2](#220-20160703)
@@ -30,6 +31,78 @@
 * [Version 0.9.4](#094-20131206)
 * [Version 0.9.3](#093-20131127)
 * [Version 0.9.2](#092-20131115)
+
+## 2.5.0-2017.02.23
+New:
+* Launch manual sign tool from advanced search
+* ItemList sign layouts with several items per sign
+* Direct editor for server-side parameters table
+* Vendor catalog upload option that updates rather
+  than replaces the existing catalog
+* Report showing which item was a coupon was [probably]
+  used for
+* Report showing item movement discrepancy between
+  stores
+* Tool to build store transfers as purchase orders
+* CLI tool to check SPINS' week numbering
+* Returns report
+* Optional coupon family code enforcement
+* Report of organic sales and % of sales
+* Tool for selectively filtered member lists
+* Task to compress stored signature images
+
+Improved:
+* Text overrides on signs behave consistently from
+  searches and from batches
+* Service scale fields can be updated without changing
+  or knowing price
+* Duplicate items are avoided in sign making
+* UPC field on advanced search accepts UPCs with dash
+  or space delimitted format
+* SKU added to several reports
+* UNFI invoice import writes receivedQty correctly in
+  individual units when possible
+* Build-list tool has three separate tabs
+* Clearer terminology on breakdown items editor
+* Coupon report shows manufacturer name when possible
+* Last quarter sales aggregation is store-aware
+* Batch creation from search does not apply any rounding
+  unless requested.
+* Cut all option on batches
+* Discount(%) eligibility of house coupons depends on the
+  discount type
+* Better user ID tracking on purchase order activity
+* Member contact info import leaves omitted fields
+  unchanged
+* Repeat field to duplicate an entire set of signs
+* Asynchronous UDP message handling in NewMagellan allows
+  some blocking ActiveX calls to be cancelled rather than
+  creating a backlog of pending messages from POS
+* Statements Plugin can send AR statements via email
+* Batch list can be filtered by date
+* Changing sign layout no longer resets other edits
+* Most report headers stay on screen as the report
+  is scrolled.
+* Storing item costs with 3 decimal places is supported
+* Eliminate unnecessary POS => device communication to reduce
+  intermittent serial protocl errors
+
+Fixed:
+* Bug preventing editing of purchase order items with
+  non-ascii characters in their descriptions
+* Shipping markup applied correctly in price calculations
+* Member AR editor sets ChargeOk as expected
+* EMV transactions can be voided
+* Editor for vendorItems handles cost field correctly
+* $0 price does not crash sign creation
+* Large text centering on receipts
+* Missing fields don't crash batch-from-search
+* Age restriction math no longer hits 32-bit limitations
+* Several issues that prevented installing Office
+  on PostgreSQL (this is still in no way recommended for
+  production use)
+* Organic flag handling in UNFI imports
+* Item flags are saved for all stores' items
 
 ## 2.4.0-2016.11.17
 New:
