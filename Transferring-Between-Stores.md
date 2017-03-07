@@ -1,5 +1,3 @@
-_N.B. This is preliminary documentation for a feature that's not in a formal release yet. It is in the public master branch for bleeding edge users._
-
 ### Transferring Product
 A transfer between stores consists of two offsetting purchase orders (PO). In a transfer from "Store A" to "Store B":
 * The first PO will belong to Store A
