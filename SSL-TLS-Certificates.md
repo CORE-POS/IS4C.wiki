@@ -24,4 +24,4 @@ Using `nginx`:
 Your nginx installation likely has a skeleton SSL configuration already in place. It might be in its own configuration file or might just be in the regular config file (possibly commented out). You're looking for a `server` block that says `listen 443`. Uncomment the whole block if necessary. Change the `ssl_certificate` line to the path to your `cert.pem` file and the `ssl_certificate_key` line to point to your `key.pem` file. You may also have to copy bits of configuration like FastCGI from the HTTP `server` block to the HTTPS `server` block. Do whatever is necessary to make sure this config file is enabled - possibly nothing, possibly some symlinking - and restart the nginx service. If the machine responds to HTTPS requests, it worked. You'll probably get a big scary certificate warning page though (see Step 3).
 
 ### Step 3
-Import your certificate into browser(s) to eliminate error and warning messages.
+Import your certificate into browser(s) to eliminate error and warning messages. Procedures vary, but you generally want to import you cert.pem as a trusted root certificate and then often have to restart the browser.
