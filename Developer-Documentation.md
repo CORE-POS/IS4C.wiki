@@ -6,6 +6,7 @@
 * [[Side by Side Installations]]
 * [[Office Development]]
 * [[Lane Development]]
+* [[Customer Accounts]]
 * [[Character Encodings and Unicode]]
 * Auto generated documentation for classes and functions can be found [here](http://core-pos.github.io/IS4C/)
   * [Office Classes & Functions](http://core-pos.github.io/IS4C/output/fannie/html/)
