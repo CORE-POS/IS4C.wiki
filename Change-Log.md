@@ -1,3 +1,4 @@
+* [Version 2.6](#260-20170426)
 * [Version 2.5](#250-20170223)
 * [Version 2.4](#240-20161117)
 * [Version 2.3](#230-20160908)
@@ -31,6 +32,54 @@
 * [Version 0.9.4](#094-20131206)
 * [Version 0.9.3](#093-20131127)
 * [Version 0.9.2](#092-20131115)
+
+## 2.6.0-2017.04.26
+New:
+* tenders.EndTransactions allows for tender types that do *not* immediately end the transaction if amount due <= 0
+* [Some] GS1 databar coupons verified to work
+* Movement tags layout that includes weekly baseline movement and tracks drift since the last printing
+* SQLManager can specify connection character set
+* Product Attributes (see #833)
+* houseCoupons.virtualOnly restricts coupon usage based on whether a virtual copy has been assigned to the customer's account
+
+Improvements:
+* New-style task to manage virtual coupons on the backend
+* Reports arrived at from advanced search can be downloaded
+* Transfer tool has 2nd coding option for internal transfers
+* products.last_sold ignores special orders
+* Price-less tag layout includes a SKU barcode
+* Template for 3 checks/page check paper stock
+* Backend receipt reprints show discount amount
+* FloorSections generally handle storeID better
+* Linea scanning handles UPC-E barcodes
+* Import ad text has an overwrite option
+* More choices for patronage allocation based on owner status
+* SPINS date handling sends most recent possible data even when the week numbering scheme involves a negative offset
+* Purchase orders highlight items that are on sale in blue
+* Purchase orders can be directly submitted via email
+* Single-vendor PO works with handheld scanner
+* All built-in reports assigned to a category
+* Build List can hop to advanced search w/o a copy/paste step
+* NumPad notifier improves capabilities of touchscreen lane
+
+Fixes:
+* Virtual coupon validity isn't time sensitive
+* MemTotalAction check needs namespace
+* Group item edit requires expected user account permissions
+* Group edits don't cascade across items
+* SpecialDept session injection in factory method
+* Broken lane session is no longer an infinite redirect loop
+* Prevent assigning duplicate cashier passwords
+* Item search heeds store IP setting
+* ABGroup price method inherits item's tax, foodstamp settings
+
+Internal:
+* Removed references to some old tables
+* Linea-related javascript moved to a linea.js file
+* Lane copes with failed database connection a bit more smoothly
+* Use transactions more often on INSERT heavy sections to avoid extra overhead with InnoDB tables
+* NamedSession wrapper prevents side-by-side Office installs from accidentally loading one another's classes
+* Void class on the lane was renamed VoidCmd for PHP 7.1 compatibility
 
 ## 2.5.0-2017.02.23
 New:
