@@ -2041,9 +2041,8 @@ Depends on:
 * products (table)
 
 Use:
-Table mapping vendor SKUs to 
-store UPCs. Most commonly used
-for bulk items sold by a PLU rather
+Table mapping vendor SKUs to store UPCs.    
+Most commonly used for bulk items sold by a PLU rather than UPC.
         
 ### vendorSRPs
 Name                     |Type           |Info
