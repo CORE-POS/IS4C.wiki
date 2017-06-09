@@ -36,3 +36,21 @@ Sales should be deducted from inventory automatically. Shrink is counted separat
 The Inventory (Approximate) task should be scheduled to run nightly. This recalculates inventory based on the day's activity. Auto Order can generate orders based on pars if that seems like a good idea.
 
 There is also a fair amount of data maintenance to ensure the different components fit together - items need to belong to a vendor, they need a corresponding vendor catalog entry defining case size / order-able quantity, the UPCs on sales, orders, and counts have to agree, etc.
+
+### A Step-by-Step Example
+(These steps most likely will not all occur on the same day)
+* Enter a new item. Make sure the case size is correct (one is fine). If relevant make sure the SKU is correct, too.
+  * If you're dealing with a number of existing items, checking case sizes and SKUs may be easier via Item Maintenance => Manage Vendors and then Edit Vendor Catalog.
+* Go to Item Maintenance => Perpetual Inventory to enter count(s) and par(s).
+  * Scan an item to enter a count & par for that individual item, **OR**
+  * Choose a vendor to enter counts & pars for multiple items from that vendor (e.g., entering count information that was recorded on paper).
+* Generate order(s) for items with current quantity on hand less than par
+  * Go to Item Maintenance => Purchase Orders then Generate Order. Select vendor(s).
+  * Generated orders will appear in the "Pending" set
+  * Click Add Items in an order to make any adjustments
+* Email/fax/phone the order information to the vendor
+  * Mark the order as "Placed"
+  * This will increase inventory immediately by the ordered quantities.
+* Receive the Order
+  * Pull up the order in Item Maintenance => Purchase Orders and click Receive. If you aren't using a handheld clicking Receive All probably makes the most sense.
+  * The received quantities will *default* to the same as the ordered quantities. If there are any discrepancies/out-of-stocks/etc adjust the numbers and save.
