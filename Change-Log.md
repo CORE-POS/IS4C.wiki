@@ -1,3 +1,4 @@
+* [Version 2.7](#270-20170630)
 * [Version 2.6](#260-20170426)
 * [Version 2.5](#250-20170223)
 * [Version 2.4](#240-20161117)
@@ -32,6 +33,83 @@
 * [Version 0.9.4](#094-20131206)
 * [Version 0.9.3](#093-20131127)
 * [Version 0.9.2](#092-20131115)
+
+## 2.7.0-2017.06.30
+New:
+* Price checker UI for unattended / in-aisle
+  scanner
+* Enabled sign and shelftag layouts is configurable
+* Fractional cases are allowed in POs
+* Vendor Aliases as a new approach to handling edge
+  cases. Replaces SKU mapping, breakdowns, and scale
+  linked PLUs a single solution
+* Tab-separated option on reports
+* Narrow flag in productUser for items that require
+  narrow shelftags
+* products.created column to distinguish new items from
+  never-sold items. One-time task provided to populate.
+  May take awhile to run.
+* Group Edit has a further option to update almost any
+  products field en masse.
+* Backend tooling to setup virtual patronage for existing
+  lane-side plugin
+* Kitchen ticket printing
+  See https://github.com/CORE-POS/IS4C/issues/870
+  Note this is a spec implementation that hasn't seen
+  production usage
+* Partial day sales batches
+  See https://github.com/CORE-POS/IS4C/issues/869
+  Note this is also a spec implementation that hasn't
+  seen production usage
+
+Improved:
+* Tabbed PO display is faster
+* Items w/o SKUs can still be added to POs from SPOs
+* Separate exports on Build List (ShelfAudit)
+* Limit SPO vendor choices to known vendors
+* PO view defaults to last 30 days intead of current month
+* Pending vs placed PO fields are more consistent
+* Direct qty adjustors on pending PO view
+* Vendor account numbers can be stored w/o enabling
+  fully automated orders
+* % discount house coupon options are only available
+  with no-minimum-purchase coupons to prevent costly
+  mistakes
+* Item editor shows perpetual inventory status if
+  applicable
+* Same-vendor POs can be merged
+* Multi-UPC advanced search can allow SKUs too
+* "Live" and "Count" perpetual inventory pages combined
+  into a single list
+* UPCs on default 12up layout
+* Event handling in EMV device driver minimizes active
+  waiting time
+* Mark PO items in current or upcoming sales
+* Support for alternate, newer ESC/POS image storage
+* InstaCart export updated to match v3.0 spec
+
+Fixed:
+* Backend tender report doesn't crash w/ no results
+* Lane install page doesn't crash on locale field
+* Legacy tag wrapper passes correct description to
+  PDF generator
+* Credit POs aren't counted in inventory
+* Ignore old composer copy of ADOdb even if present
+* LaneTenderReport heeds OverShortTools DB config
+* All Office plugin database models specify a preferred
+  database
+* Batch Before After report... works
+* When a new item is found in an existing vendor catalog
+  that fact is displayed on screen.
+* Advanced Search permalinks work with POST
+* Converting PO CSV to HTML email handles empty cells
+* Notes field for sales batches
+* Redirect chain advanced search => Create batch => batch view
+
+Miscellania:
+* Experimental Spanish transaltion of lane
+* Algorithmic pars abstraction layer (work in progress)
+* Dropped ancinet, invalid subdepts sample data
 
 ## 2.6.0-2017.04.26
 New:
