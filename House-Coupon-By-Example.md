@@ -40,11 +40,32 @@ Info that's common to all coupons
 
 ---
 
+### $1 off with a Qualifying Item
 [[images/coupon/dollar-off-qualifier.png]]
 
+* This coupon requires an associated list of items. The QUALIFIER/DISCOUNT/BOTH type does not matter.
+* The minimum means the customer must purchase at least one qualifying item to use the coupon.
+* The flat discount means the coupon will always be worth $1.00.
+
+---
+
+### $1 off All Qualifying Items
 [[images/coupon/dollar-off-all.png]]
 
+* This coupon requires an associated list of items. The QUALIFIER/DISCOUNT/BOTH type does not matter.
+* The minimum means the customer must purchase at least one qualifying item to use the coupon.
+* The per-item discount means the coupon will be worth $1.00 times the number of qualifying items. This will scale appropriately with by-weight items.
+
+---
+
+### Buy One Get One on Qualifying Items
 [[images/coupon/single-bogo.png]]
+
+* This coupon requires an associated list of items. The QUALIFIER/DISCOUNT/BOTH type does not matter.
+* The minimum means the customer must purchase at least two qualifying items to use the coupon.
+* The quantity discount of one means the cheapest qualifying item will be free.
+
+---
 
 [[images/coupon/mixed-bogo.png]]
 
