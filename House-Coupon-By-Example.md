@@ -13,9 +13,17 @@ Info that's common to all coupons
 * **Auto-apply** can, in conjunction with enabling AutoCoupon on the lane side, apply a coupon automatically when the requirements are met.
 * **Department** is the department number that will be assigned to the coupon itself. This is usually an accounting detail if e.g. some coupons are considered promotions while others are considered member benefits.
 
+### 5% Off a Transaction
 [[images/coupon/5-percent.png]]
 
+* No minimum means this coupon does not require any specific conditions be met to use the coupon
+* End of Transaction means the coupon *should be added at the end of the transaction*. The value of the coupon is based on the transaction total at the time the coupon is applied.
+
+### $5 Off a Transaction of $25 or more
 [[images/coupon/5-off-25.png]]
+
+* The minimum means the customer must purchase at least $25 worth of items to use the coupon. Note this is a *pre-tax* total of $25.
+* The flat discount means the coupon will always be worth exactly $5.00.
 
 [[images/coupon/half-off-qualifier.png]]
 
