@@ -13,6 +13,8 @@ Info that's common to all coupons
 * **Auto-apply** can, in conjunction with enabling AutoCoupon on the lane side, apply a coupon automatically when the requirements are met.
 * **Department** is the department number that will be assigned to the coupon itself. This is usually an accounting detail if e.g. some coupons are considered promotions while others are considered member benefits.
 
+This is not an exhaustive list of possible configurations. Not all permutations of minimum and discount types work sensibly together. Testing coupons before distributing copies to the public is strongly recommended.
+
 ---
 
 ### 5% Off a Transaction
