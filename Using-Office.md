@@ -24,3 +24,5 @@
 * [[Sales Batches]]
 * [[Special Orders]]
 * [[Synchronizing Data]]
+* [[House Coupon By Example]]
+
