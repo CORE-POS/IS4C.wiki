@@ -9,6 +9,7 @@
   * [[Service Scale Integration]]
   * [[Multi Store Item Editing]]
   * [[Printing Signs]]
+  * [[Printing Shelf Tags]]
   * [[Logging Shrink]]
   * [[Tracking Inventory]]
     * [[Transferring Between Stores]]
