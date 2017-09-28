@@ -28,4 +28,5 @@
 * Cookbook Recipes
   * [[POS Hello World Recipe]]
   * [[POS Yes/No Recipe]]
+  * [[Plugin and Back Again]]
   * [[Print Receipt Slip]]
