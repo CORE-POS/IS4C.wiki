@@ -1,4 +1,4 @@
-The idea here is to create a plugin that intercepts controls, does some work, the yields control back again.
+The idea here is to create a plugin that intercepts controls, does some work, then yields control back again.
 
 First we'll need a plugin class:
 
