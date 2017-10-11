@@ -1,0 +1,1 @@
+### Vendor Item Aliases Example
