@@ -6,7 +6,7 @@ items sold both singly and as part of a larger set and items sold using
 an in-store PLU number. This example looks at an Amazing Grass powder.
 
 ### The Aliases
-[[images/example-aliases.png]](https://github.com/CORE-POS/IS4C/wiki/images/example-aliases.png)
+[[images/example-aliases.png]]
 This item is available as a single packet or in a box containing 15 of
 the single packets. Since we're selling it two ways we have two alias
 entries. The **primary** alias is important to tracking inventory levels.
