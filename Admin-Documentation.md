@@ -9,4 +9,5 @@ This section discusses configuration, maintenance, and other information about t
 * [[Charge Accounts]] - allowing customers or staff to run a tab
 * [[Updating CORE]] - how to update CORE itself
 * [[Monitoring]] - built-in tools to view system status and generate notifications
+* [[Service Scales Administration]]
 * [[SSL/TLS Certificates]]
