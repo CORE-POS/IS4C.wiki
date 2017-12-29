@@ -1,3 +1,4 @@
+* [Version 2.8](#280-20171229)
 * [Version 2.7](#270-20170630)
 * [Version 2.6](#260-20170426)
 * [Version 2.5](#250-20170223)
@@ -33,6 +34,158 @@
 * [Version 0.9.4](#094-20131206)
 * [Version 0.9.3](#093-20131127)
 * [Version 0.9.2](#092-20131115)
+
+## 2.8.0-2017.12.29
+Lane:
+* New
+  * Human Readable Identifier (HRI) can be added to transaction
+    for use in place default XX-XX-XX identifier #884
+  * Cashback option for integrated transactions
+  * Single button suspend (SUSPEND) and resume (RESUME)
+  * pos-watcher.exe to ensure pos.exe is running
+  * Icons for driver apps
+  * ReducedVariableItem UPC handler to flag items sold at reduced price
+* Improved
+  * Greater run-time configurability of NewMagellan driver
+  * RemotePrint refinements after testing
+  * Write "Chip" instead of "Swipe" on receipts as applicable
+  * Allow periods (.) or dashes (-) when entering transaction
+    number for UNDO
+  * Get card balance(s) from PaycardTransactions instead of
+    sticking them in the session
+  * Use department margin to estimate cost on open rings
+* Fixes
+  * Void integrated transaction cancels in-progress signature
+    if needed
+  * Enforce void limit correctly
+  * Add missing constructor parameters in a couple places
+  * Init LC_MESSAGES manually if needed (Windows, mostly)
+  * Restore "0" as age entry bypass
+  * Only use alternate configurations if ini.json is absent
+
+Office:
+* New
+  * Plugin for integrating with AWS
+  * Audit log tracking edits to batches
+  * Exit Inventory flag for batch types
+  * Task to trim inventory count history
+  * Product Review UI for tracking price reviews on items, vendors
+  * Configurability for service scale integration #932
+  * Tool to manually mark member-only house coupons as used
+  * UI for refunded integrated card transactions
+  * Multi-level EOM Report in CoreWarehouse
+  * Invetory count history report
+  * MyWeb plugin to drive personalized customer web sites
+  * Plugin to import CPW pricing via HTTP
+  * Advanced Search for Customers
+  * Tracking batches. Not a sale or a price change. Just a defined
+    set of items you can run movement on.
+  * Pick Tags for receiving orders
+  * Map likecodes to vendor SKUs
+  * Invoice import tools for Alberts, RDW, CPW
+  * Expose floor location(s) in item editor (under sign/web data)
+  * Flag for offline lanes #947
+  * Movement on reduced items reporting
+* Improved
+  * Scan variable price barcodes in ShelfAudit
+  * Wider columns for storing email addresses #882
+  * InstaCart size, unit export formatting
+  * Faster, transactional ExcelUpload
+  * Handling SKUs in POs from SPOs w/o collisions
+  * Report link from within viewing a batch
+  * Verify batch is current before unsaling items
+  * Set start & end dates on partial batches
+  * UI tweaks when adding catalog items to POS items
+  * Faster Co+op Deals import process
+  * Scan tags option from Vendor Aliases
+  * Different search & filter options on batch list all
+    work together
+  * Use integrated card type selection to launch correct
+    type of transaction
+  * Remove free-text vendor entry; vendor in item editor is
+    always a dropdown selection
+  * Use chosen more frequently on large dropdown lists
+    especially for vendor lists
+  * Multistore support in CoreWarehouse data
+  * Give TagDataSource a default implementation so it works as
+    expected if a custom subclass isn't present
+  * Filter values that could be interpretted as formulas out of
+    Excel/spreadsheet output formats #933
+  * Flag manually specified inventory count date/times by setting
+    seconds to special values
+  * UI refinements on scanner-based receiving
+  * Admin-only option to update sign text while printing signs
+  * Attach correct storeID to backend-reversed transactions
+  * Don't auto-zero inventory counts. It isn't helpful.
+  * Link SPOs in POs as SPOs instead of as regular items
+  * Format and index a column designated "UPC" when importing a generic
+    spreadsheet
+  * Sharable quick lists, clear tabs individually
+  * Better character set support
+  * Invert house coupon list order
+  * Remove SPO items from PO if the SPO is cancelled/closed
+  * Make batch page more print friendly
+  * Use screen-size-conditional CSS to shrink the top header on mobile.
+    Also dynamically reduce table widths on PO related pages, quick list.
+* Fixed
+  * Allow non-integer pars for inventory items
+  * In Use flag behavior with all item editor search variants #881
+  * MemberREST aggregates in SQL strict mode
+  * Saner auto-add behavior for building POs #893
+  * Truncate when adding to products in SQL strict mode
+  * Fix over-long UPCs in BarcodeLib::padUPC
+  * Consistency between single and multi-vendor PO
+    building UIs #901
+  * Prevent non-numeric UPCs when cloning items
+  * Fix unicode-related errors in PO building JSON values
+  * Don't count log record quantities in reporting queries
+  * Set products.batchID when forcing a batch
+  * Correct scan rate at end of bad scans page
+  * Product list error #926
+  * Handle odd new card transaction responses in PcDailyReport
+  * Point requests that don't have a correctly formatted start
+    or end date at dlog (or dtransactions) to avoid run away
+    queries accidentally scanning through all of history
+  * Use SQL strict valid dates #935
+  * Don't re-specify database name on connect & create #936
+  * Local & Vendor handling on product list #937
+  * New & old customer storage tables #938
+  * Use fully qualified names for views spanning two or more
+    databases #942
+  * Always send by-count value on service scale item updates
+  * Sync handler for tenders that doesn't overwrite lane-side
+    tenders.TenderModule values
+  * Edit handling for READ ONLY database settings JSON
+  * Increase z-index on datepickers that open *under* other
+    page elements
+  * Treat PO quantity <= 0 as valid
+
+Dev:
+* BasicModel column default accepts boolean true as a special
+  value. The model will verify the column has a non-NULL default
+  but the model will not attempt to make the default any specific
+  value. In other words if the column default is 1 and you change it
+  to 2 the model won't suggest reverting that change.
+* Graphing migrated from d3.js to Chart.js
+* Javascript errors included in Lane error logging
+* Testing tool to verify all varieties of lane errors are logged correctly
+* Modular and git-friendlier approach to custom table syncs #898
+* C# driver errors can be written into lane error log
+* Lane class discovery *only* applies to plugins. Everything
+  outside of plugins must use a namespace so it can be located
+  without exploring the directory tree. AutoLoader and CoreLocal
+  are excepted from this requirement because they have to be
+  loaded to initialize class autoloading for everything else.
+* Connection tracking within SQLManager to restore timed out
+  connections. This is to reduce random CI run failures due to
+  a SQL connection timeout but it does mean the SQLManager object
+  stores connection credentials and var_dump'ing (or similar)
+  that object could expose them.
+* Experimental class caching idea. See 0e828dd53efc55671e4cb130b0605abf3d44501e
+* Driver exes and dlls are versioned. The build numbers are essentially
+  random and serve only as a way to verify whether two lanes are using
+  the same binaries or not.
+* SQLManager throws an explantory exception when connecting fails #941
 
 ## 2.7.0-2017.06.30
 New:
