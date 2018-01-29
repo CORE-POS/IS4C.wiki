@@ -6,4 +6,4 @@ Counts have a companion field, Pars. Both are given in individually salable unit
 
 
 ### Aliases
-Tracking always operates based on the most recent count for an item. When you enter a new count, the system starts over and works from that number. If counts were taken on paper and entered into the electronic system later, you can click Adjust Dates to back-date any counts as needed.
+If an item is purchased in one size but sold in multiple sizes, counts and pars are given in the smallest unit. For example, if Emergen-C is sold by the box and by the individual packet, counts and pars are given in individual packets. These type of items are managed as Aliases under Manage Vendors. [[Aliases Example]]
