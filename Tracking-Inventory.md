@@ -2,7 +2,7 @@
 This page describes CORE's implementation of perpetual inventory. The major components are counts, orders, and sales. There's also some routine maintenance.
 
 ### Counts
-You always get started by counting what you currently have. Inventory only attempts to track items that have a count entered into the system. It's OK to have some items included in inventory and others excluded.
+You always get started by counting what you currently have. Inventory only attempts to track items that have a count entered into the system. It's OK to have some items included in inventory and others excluded. See [[Base Counts]] for more in-depth information.
 
 Counts are entered on the Inventory Counts page. You can enter counts for a single item (by UPC) or for all items from a vendor. The optional super department filter is sometimes useful with larger vendors. In either case you have the option to enter a new **count**, a new **par**, or both. The **count** is how many individual, salable units you have. The **par** is how many individual, salable units you want to keep in stock. To update only the par leave count blank.
 
@@ -11,7 +11,7 @@ If an item is purchased in one size but sold in multiple sizes, counts and pars 
 Tracking always operates based on the most recent count for an item. When you enter a new count, the system starts over and works from that number. If counts were taken on paper and entered into the electronic system later, you can click *Adjust Dates* to back-date any counts as needed.
 
 ### Orders
-Orders must be entered into CORE for inventory tracking to function. Order entry and management tools are all found item the Item Maintenance menu under Purchase Orders.
+Orders must be entered into CORE for inventory tracking to function. Order entry and management tools are all found item the Item Maintenance menu under [[Purchase Orders]].
 
 To create a new order, use Create Order => By Vendor. This creates a single order built from a single vendor's catalog of items. On the Item Search tab order you can search for items by SKU or UPC and add them to the order. On the Item List tab you can see all items currently on the order and alter quantities. When you're done click View Order. To go back and add more items or adjust quantities click Add Items.
 
