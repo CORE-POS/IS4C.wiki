@@ -18,6 +18,7 @@
   * [[Inactive Members]]
   * [[Patronage]]
 * [[Managing Tax Rates]]
+  * [[Tax Reporting]]
 * [[Managing Tenders]]
 * [[Purchase Orders and Invoices]]
 * [[Receipt Messages]]
