@@ -1,6 +1,6 @@
 The lane has some touchscreen functionality built in. To enable touchscreen options:
-* Turn on the QuickKeys plugin. This provides touch-friendly menus.
-* Turn on "Screen keys" on the **Extras** tab.
+* Turn on the QuickKeys on the **Plugins** tab. This provides touch-friendly menus.
+* "Enable onscreen keys" on the **Extras** tab under **Display Settings**.
 
 ### Touch operations
 Dialog boxes at minimum will provide a touchable Clear button. If other actions are possible, such as Confirm, button(s) will also be provided. This is true of the majority of dialog but not yet all of them. Non-conforming dialogs should be reported as UI bugs.
