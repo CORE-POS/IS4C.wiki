@@ -1,5 +1,5 @@
 The lane has some touchscreen functionality built in. To enable touchscreen options:
-* Turn on the QuickKeys on the **Plugins** tab. This provides touch-friendly menus.
+* Turn on QuickKeys on the **Plugins** tab. This provides touch-friendly menus.
 * "Enable onscreen keys" on the **Extras** tab under **Display Settings**.
 
 ### Touch operations
