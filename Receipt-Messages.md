@@ -3,7 +3,7 @@
 That said, here are the steps:
 
 1. Go to the Admin menu in Fannie.  You'll find an option at the bottom of the pop-up menu called Receipt Messages.  Click it.
-  - *NOTE: If you don't see this option contact your POS support provider and request this.*
+  - *NOTE: If you don't see this option contact your POS support provider and request this (note 1).*
 2. Select the "Type of Text" from the pull-down menu.  *fig. 1*  You will be presented with the current custom messages for the selected type. *fig. 2*  You may edit freely, delete, or add new lines.  Don't forget to click "Save".
   - *NOTE: The character limit for receipt messages is 55 characters.  This includes spaces and punctuation.
 4. Next you need to sync the messages to the lanes.  Referring to *fig. 3* below:
@@ -26,3 +26,5 @@ One note:  If a cashier is logged in during the Synchronization step, the new re
 *fig. 3*
 
 ![](http://docs.core-pos.com/i/Fannie___Sync_Lane-rcpt-msg.png)
+
+*note 1*  The editor is at `admin/ReceiptText/LaneTextStringPage.php`
