@@ -14,6 +14,7 @@ It is highly likely that any off the shelf USB reader will just work. If you can
   * Very old and may be difficult to source new units
 * Datalogic Magellan 8100
 * Datalogic Magellan 8300
+* Datalogic Magellan 8400
 * Datalogic Magellan 8500
   * Known issues: the 3rd generation 8500xt has some sensitivity issues that can cause it to stop weighing until power cycled. Recalibration, reduced motion level filtering, sturdier physical mountings, and better electrical conditioning (good UPS and/or "clean" circuit) have helped in some cases but no one has been able to eliminate the behavior completely.
 
