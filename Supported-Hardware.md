@@ -26,6 +26,7 @@ It is highly likely that any off the shelf USB reader will just work. If you can
   * Known issues: the serial/RS232 version isn't currently supported in Linux. Status on Windows is unknown.
 * Epson TM-88 series
   * Do not support check endorsement
+
 Other Epson printers may also work as there's a decent chance they all speak the same language.
 
 ### Cash Drawers
