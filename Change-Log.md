@@ -1,3 +1,4 @@
+* [Version 2.9](#290-20180509)
 * [Version 2.8](#280-20171229)
 * [Version 2.7](#270-20170630)
 * [Version 2.6](#260-20170426)
@@ -34,6 +35,98 @@
 * [Version 0.9.4](#094-20131206)
 * [Version 0.9.3](#093-20131127)
 * [Version 0.9.2](#092-20131115)
+
+## 2.9.0-2018.05.09
+New:
+* Lane offline flag
+* Market Bucks plugin
+* Lane-side performance metrics via PROFILE
+* Dummy paycard responses in training mode
+* CPW Price import task
+* Loading animation on lane login & card transactions
+* Two-factor auth in Office/backend
+* E2E Credit & Gift transactions via ID Tech SecureMAG
+* Lane as Electron app
+* Catalog item editor module to delete extra vendorItems
+  records from very large catalogs
+* Option to "stripe in" extra rows on item editor's
+  base module. Item Flags as proof-of-concept
+* Proof-of-concept Rosie integration plugin
+* Proof-of-concept Stripe integration
+* TCP printing (not new so much as removed and re-added)
+
+Improved:
+* Shelf audit supports pending and complete
+  special order items
+* Lane cache warming to speed up first scan
+* Shelf audit counts can be imported into
+  perpetual inventory
+* More meta data with like codes
+* Do-not-duplicate flag for special orders
+* Option to skip first X rows for spreadsheet uploads
+* Vendor editor view-only permissions
+* Linea works w/ receiving purchase orders
+* Better group & sale price interop #952
+* Locking for tasks to prevent concurrency
+* Error logging notes when an exception causes the message
+* Better handling of zero dates (0000-00-00)
+* Embed rate in TAXLINEITEM records
+* Table for compenents of composite tax rates
+* Various quick keys improvements #968
+* Better SPO <=> PO linking on items
+* New items report utilizes products.created for
+  better performance
+* Handle multiple B2B payments in one transaction
+* House Coupon editor links UPCs to item editor
+* Mailchimp integration updated to use v3 API
+* Toggleable charts on General Day report
+* Simplify item-by-item PI count entry
+* Flag SKU-matched Co+op Deals items
+* Purchase Order flag to mark as not-inventory
+* Paycard balance checks are available without requiring
+  a subtotal first
+* Install UI warns on unsupported PHP versions
+* Special Order item SKU field is user editable
+* Item Editor responds better to resize / small screen
+* Correlated movement supports per-store results
+* Auto-prefix TenderReport classes #981
+* Receipt thank you message can be disabled #978
+* Update Instacart export format to latest spec
+* Day-of-week filter for hourly sales & transaction
+  reports
+* Auto-create PaymentPlan entities to line up with
+  recurring equity payments
+* Scale integration supports inUse flagging
+* Price change batches integrate with service scales
+* Product import handles multistore records
+* Configuration option to disable discount-at-register
+  on service scale / UPC prefix "2" items
+* Paycard entry method is tracked as swipe/chip/nfc
+  instead of treating all three as swipe
+* Ordered but not received items no longer count
+  toward inventory once any item in the order has
+  been received
+
+Fixes:
+* Staff AR Payroll deduction saves correctly
+* Removed class-cache concept. Ultimately too
+  complicated for minimal gains
+* Margin Tool From Search handles single/multi
+  store correctly
+* Various query issues from moving MySQL to
+  strict mode during CI tests
+* Receipt message mods configuration UI #965
+* Build issue w/ ComPort.dll
+* DB detection during lane install crashes less
+* Include PartialBatches in default install
+* Tax/FS/etc toggles don't mess up customer search
+* Dies with an error message if the environment is
+  broken instead of having an infinite redirect loop
+  See #976
+* Queueing binary data (signature images) through Redis
+  is handled correctly
+* Handle sequence correctly when splitting or duplicating
+  special orders
 
 ## 2.8.0-2017.12.29
 Lane:
