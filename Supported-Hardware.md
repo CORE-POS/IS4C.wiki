@@ -35,19 +35,19 @@ CORE expects cash drawers to be connected to receipt printers. Any drawer that i
 ### Card Terminals
 * Generic USB magnetic stripe reader (including those built into keyboards)
   * Finding a processor that will let you use a non-encrypting reader is getting tougher every year. Encrypting readers are also a good idea anyway.
+
+* Verifone VX805
+  * Supported via Datacap middleware.
+  * Supports EMV (Windows-only)
+  * Supports multiple processors
+* Ingenico iSC250
+  * Currently supported by Datacap middleware for non-EMV transactions
+    * Supports EMV (Windows-only)
+    * Supports multiple processors
+  * Very alpha native support. Getting a native integration certified to handle EMV may be a giant headache and is not a high priority.
 * ID Tech Sign&Pay (IDFA-3153M)
+  * **Device has been discontinued by manufacturer**
   * Supports encrypted transactions with Mercury
   * Has been heavily tested in real world deployments
   * Does not (and likely will not) support EMV
   * Known issues: the driver works better in Windows. There's no single showstopping bug in Linux but rather inconsistencies.
-* Verifone VX805
-  * Supported via Datacap middleware.
-  * Supports EMV (currently Windows-only)
-  * Will support multiple processors
-  * Requires an extra hardware dongle to use with non-Windows lanes.
-* Ingenico iSC250
-  * Very alpha native support. Getting a native integration certified to handle EMV may be a giant headache.
-  * Currently supported by Datacap middleware for non-EMV transactions
-    * Will support EMV
-    * Will support multiple processors
-    * Requires an extra hardware dongle to use with non-Windows lanes
