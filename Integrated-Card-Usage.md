@@ -22,6 +22,8 @@ To run a transaction, *the cashier must first finish ringing in items*.
 It's possible to skip over step 2 by appending a tender type to the command, e.g. `DATACAPCC`. The command `DATACAPAUTO` will skip directly to step 4 defaulting to card type credit (or EMV, if enabled) and the current transaction total as the amount.
 
 ### ID Tech Sign&Pay
+_N.B. This device has been discontinued by the manufacturer. It may still be possible to find used devices or old inventory but this is almost certainly not a future-proof option circa 2018._
+
 The ID Tech device supports point to point encryption (P2PE) but is tied to one specific processor. There is no way to add EMV support.
 
 When running a transaction, the customer can swipe their card, choose their card type, and if necessary enter a PIN while the cashier is still ringing in items. When the customer is finished:
