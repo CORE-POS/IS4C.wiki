@@ -15,7 +15,4 @@ CORE eventually needs to handle GS1 Databar barcodes. This affects a couple part
 ### Implementation
 The NewMagellan driver will prefix GS1~ to databar scans as described. GS1 scanning has to be specifically enabled on the scanner-scale; it's turned off by default.
 
-The UPC parser does handle the GS1~ prefix. This hasn't been rigorously tested. The DatabarCoupon SpecialUPC handler theoretically enforces the rules encoded in a GS1 application identifier 8110 coupon. This is based completely on spec and hasn't been tested.
-
-### Roadmap
-The "official" date for mandatory GS1 support came and went a couple years ago without any noticeable change. This is a low priority until someone actually wants to use it, but there's probably not much work required to support GTIN-14. Coupons encode **a lot** more information so making sure DatabarCoupon enforces all the rules correctly will be more of an undertaking.
+The UPC parser does handle the GS1~ prefix. The DatabarCoupon SpecialUPC handler included in version 2.6 or higher has been used in production and works for at least the commonly encountered coupons. I think there's at least sixteen thousand permutations that these style coupons can use so it's possible there are some configurations that aren't handled correctly. At this point bug reports would be helpful. The number of variants actually used in practice is probably significantly smaller than the theoretical number of variants and focusing attention on the practical use cases seems most efficient.
