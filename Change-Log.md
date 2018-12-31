@@ -1,3 +1,4 @@
+* [Version 2.10](#2100-20181231)
 * [Version 2.9](#290-20180509)
 * [Version 2.8](#280-20171229)
 * [Version 2.7](#270-20170630)
@@ -35,6 +36,74 @@
 * [Version 0.9.4](#094-20131206)
 * [Version 0.9.3](#093-20131127)
 * [Version 0.9.2](#092-20131115)
+
+## 2.10.0-2018.12.31
+New:
+* Editor for RemotePrint table
+* Receipt printing can default to disabled
+* Lane-side inventory level check
+* Support for different card processors on front
+  and back ends
+* Buy one get one half off house coupon
+* Optional HTTPS support
+* DB connectivity in pos.exe
+* Sales lift detail on batch reporting
+* End Cap planner
+* Audit logging on special orders
+* Contribution tool to examine margin
+* Tipping (in theory)
+* Same payment card report
+* Nth receipt functionality (periodic / random
+  additional content on receipts)
+* 1-up sign layout
+
+Improved:
+* Use type-to-filter selections more consistently for
+  vendors and likecodes
+* Include tax rates in routine server-lane sync
+* Reprint receipts via AJAX to avoid user-facing fatal
+  errors
+* View all purchase orders for a given vendor
+* Expanded options on autocompleting item names
+* eWIC support (in theory)
+* Automatable lane status
+* Members report distinguishes types of equity
+* Batches can include a cost as well as price. Presently
+  this has no UI but will update costs when the batch
+  is applied
+* Uploading Basics spreadsheet is faster
+* Warning dialog on PLU items that aren't inUse
+* Lane low-inventory warning
+* Default flags for discontinued & out of stock
+* Shrink tool supports variable price UPCs
+* Auto-selected multipliers on sign prices are
+  less aggressive
+* Improved Instacart support
+* UI for managing CustomerNotifications
+* LDAP authentication times out more sensibly if
+  the directory server is down
+* Individual item sign counts
+* Configurable price rounder
+* Product flags on advanced search
+* "Per day" limits for house coupons as well as
+  the existing total usage limit
+
+Fixes:
+* Don't let IP detection override submitted value
+* Overhauled margin weighting for weekly sales data
+* Query problem assigning cashiers to stores
+* Query problem with invalid datetimes
+* Ensure reports with a store field are using it
+* Cashback shouldn't persist across transactions
+* Syncing custdata works correctly
+* Arrows on paired batch UI
+* Solved duplicate INSERT with javascript-based file
+  upload processing
+* Correct cost on variable price items even when quantity
+  rounding issues are present
+* Problem get MasterSuperDept <option>s when working
+  with multiple named databases
+* Leading whitespace doesn't break customer search
 
 ## 2.9.0-2018.05.09
 New:
