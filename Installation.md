@@ -11,8 +11,8 @@
 ## System Requirements
 CORE-POS is a web based system. It requires a web server,
 a database server, and PHP.
-* PHP must be version 5.5+.
-  * PHP 7 should work but has not been thoroughly tested yet.
+* PHP should be version 7+
+  * PHP 5.5+ probably still works but is not recommended
   * [[Supported PHP Versions]]
 * [Composer](https://getcomposer.org/) is needed to manage plugin packages.
 * Apache2+ is the primary webserver in production usage. CORE-POS does
