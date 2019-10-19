@@ -62,7 +62,7 @@ documentation if you go a different route. The goal is to clone the repository s
 under your web server root.
 ```
 $ cd /path/to/webroot
-$ git clone --depth 1 https://github.com/CORE-POS/IS4C.git
+$ git clone --depth 1 --no-single-branch https://github.com/CORE-POS/IS4C.git
 $ git checkout version-2.1
 ```
 
