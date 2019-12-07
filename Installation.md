@@ -78,7 +78,7 @@ If necessary first install [Composer](https://getcomposer.org/) on your system, 
 $ cd /path/to/webroot/IS4C
 $ cp composer.json.dist composer.json
 # You may need to install composer. On Ubuntu:
-#  $ apt-get composer install
+#  $ apt-get install composer
 $ composer install
 # This may not work because of missing PHP extensions:
 #  "the requested PHP extension gd is missing from your system."
