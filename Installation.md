@@ -63,7 +63,10 @@ under your web server root.
 ```
 $ cd /path/to/webroot
 $ git clone --depth 1 --no-single-branch https://github.com/CORE-POS/IS4C.git
-$ git checkout version-2.1
+$ cd IS4C
+# Check this website for named releases.
+#  If you don't 'git checkout' you will be in the branch called 'master'.
+$ git checkout version-2.11
 ```
 
 If you are using your own fork, substitute your fork's URL in the clone step. To
