@@ -1,4 +1,4 @@
-Member management will show you a total of all equity purchased under each member number.  This is tied directly to transactions that took place at the register and doesn't require any manualy entry.  That said, there are cases where an adjustment needs to be made to the totals recorded in the POS.  There are 2 tools to assist in this:  Convert Equity, and Transfer Equity.
+Member management will show you a total of all equity purchased under each member number.  This is tied directly to transactions that took place at the register and doesn't require any manual entry.  That said, there are cases where an adjustment needs to be made to the totals recorded in the POS.  There are 2 tools to assist in this:  Convert Equity, and Transfer Equity.
 
 ## Convert Equity
 
