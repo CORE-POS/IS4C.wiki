@@ -7,7 +7,7 @@ Unsupported means issues stemming from using an older version of PHP will not be
 Currently anything less than PHP 5.3 will fail catastrophically for lack of namespace support. Starting in version 2.1 CORE may include libraries from composer that require PHP 5.5 or higher. These libraries are still largely optional; the system won't fail without them but some more obscure features won't work correctly. Short array syntax is one of the biggest compatibility problems so using at least PHP 5.4 may be sufficient to smooth over some problems.
 
 ### Is PHP 7 supported?
-Probably. If you're upgrading an existing system make sure you've fully converted configurations to use `mysqli` or `PDO`.
+Yes. PHP up to 7.2.x definitely work. PHP up to 7.4.x should work although possibly with some log noise from If you're upgrading an existing system make sure you've fully converted configurations to use `mysqli` or `PDO`.
 
 ### What if my system doesn't include a supported version?
 One option is to upgrade your system. Among the major players:
