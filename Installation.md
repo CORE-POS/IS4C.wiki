@@ -23,6 +23,9 @@ a database server, and PHP.
   probably usable still with minimal effort. Adding support for 
   additional flavors of SQL is not out of the question but would
   involve some work.
+  * Setting `sql_mode` to `''` is recommended. Somewhat stricter settings will work,
+    but `ONLY_FULL_GROUP_BY` behavior varies by MySQL version down the patch level
+    in what aggregate queries it supports.
 * PHP must be configured with support for your chosen DB. Using PDO or
   mysqli with MySQL/MariaDB is highly recommended. The POS installation
   also requires support for sockets. Some features may require additional
