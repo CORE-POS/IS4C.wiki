@@ -14,7 +14,7 @@ a database server, and PHP.
 * PHP should be version 7+
   * PHP 5.5+ probably still works but is not recommended
   * [[Supported PHP Versions]]
-* [Composer](https://getcomposer.org/) is needed to manage plugin packages.
+* [Composer](https://getcomposer.org/) 2.0+ is needed to manage plugin packages.
 * Apache2+ is the primary webserver in production usage. CORE-POS does
   not rely on any Apache-specific features so other web servers will
   likely work if desired. Nginx is known to work on Linux.
