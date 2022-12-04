@@ -168,6 +168,7 @@ CORE should work just fine without any special tuning but this section includes 
 * Disable modules you aren't using. The bare minimum is a driver for your database (typically mysqli, PDO, or mysql). POS also requires sockets. Integrated card processing requires cURL and OpenSSL. LDAP is required for LDAP-based authentication. Some spreadsheet report formats may require DOM, XSL, and Pear.
 * Use Zend OpCache. This extension is the replacement of APC as of PHP 5.5 and is supposed to be better. It's available as a PECL extension for PHP 5.3+. Installing on a linux system is *probably* "sudo pecl install zendopcache". If "pecl" isn't available, you need to install the base PEAR package for your distro. Whether PHP ini file(s) need to be edited to enable the new extension likely varies by distro.
 * Try FastCGI instead of mod_php (and report back whether or not it helps!)
+    * If you choose to use FastCGI, or find it is being used (see "Server API" in `phpinfo()`), set `auto_globals_jit=false` in your PHP configuration.
 
 ### MySQL
 * Disable DNS lookups. Either put "skip-name-resolve" in my.cnf so lookups don't occur at all or put common clients in the OS' hosts file so lookups are near instantaneous.
